@@ -8,14 +8,14 @@ All about me
 
 
 
-Hi, I’m Rajlaxmi Bandivadekar, a passionate clinical research professional and an aspiring Data Analyst. I love exploring data, uncovering insights, and finding creative solutions to challenges. I’m continuously growing my skills in Power BI, SQL, Excel, and AI-powered analytics. My goal is to combine my clinical research experience with my passion for data to create meaningful, impactful solutions.
+A passionate clinical research professional and an aspiring Data Analyst. I love exploring data, uncovering insights, and finding creative solutions to challenges. I’m continuously growing my skills in Power BI, SQL, Excel, and AI-powered analytics. My goal is to combine my clinical research experience with my passion for data to create meaningful, impactful solutions.
 
   
 
 **Talking about Personal Stuffs:**
 
 - I’m currently working in Clinical research organisation;
-- I’m learning A.I Magics and Data Analytics;
+- Continuously learning analytical skills and AI ;
 - How to reach me: rajbandivadekar@yahoo.com
 
 
